@@ -1,0 +1,210 @@
+{
+  "Hairs - 3": [
+    {
+      "mat_guid": "bf739190d6e7b2b4486949b9f5a7c137",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Hairs\\Hair.mat",
+      "tex_guid": "cda652f9467fd5a4c9f95191226da20a",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Hairs\\No Saturation 01.png"
+    },
+    {
+      "mat_guid": "bf739190d6e7b2b4486949b9f5a7c137",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Hairs\\Hair.mat",
+      "tex_guid": "cda652f9467fd5a4c9f95191226da20a",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Hairs\\No Saturation 01.png"
+    }
+  ],
+  "Body": [
+    {
+      "mat_guid": "29605ce152825ff4e8edcb3b4c67d90f",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Body\\Body.mat",
+      "tex_guid": "91f19f8c005d7a34ea9af5f4b28cf8a5",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Body\\BodyOG.png"
+    },
+    {
+      "mat_guid": "3ae55dca46c15e64d947b8eefae05b0a",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Body\\Lashes Blush.mat",
+      "tex_guid": "8290c424e92557d4ab8b8a8a0145590b",
+      "tex_path": null
+    },
+    {
+      "mat_guid": "88a9af01391df654d8e1c41db1d5fc46",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Body\\Head.mat",
+      "tex_guid": "669d0d69373295f4785cc8224f86273d",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Body\\HeadOG.png"
+    },
+    {
+      "mat_guid": "c72b3cdf1e0a9234b9465aa876580868",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Silver.mat",
+      "tex_guid": null,
+      "tex_path": null
+    },
+    {
+      "mat_guid": "c72b3cdf1e0a9234b9465aa876580868",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Silver.mat",
+      "tex_guid": null,
+      "tex_path": null
+    }
+  ],
+  "Acc - Anarchy Chain": [
+    {
+      "mat_guid": "c72b3cdf1e0a9234b9465aa876580868",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Silver.mat",
+      "tex_guid": null,
+      "tex_path": null
+    },
+    {
+      "mat_guid": "67a74d64a12e10e4d9e6733b67e16519",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Pearl.mat",
+      "tex_guid": null,
+      "tex_path": null
+    }
+  ],
+  "Bottoms - Boxers": [
+    {
+      "mat_guid": "7dc303ffb0b3e134bba4307951ffd56d",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Bottoms\\Boxers\\Boxers.mat",
+      "tex_guid": "19d746cb56e31b1479c6a448e4650f04",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Bottoms\\Boxers\\boxers.png"
+    }
+  ],
+  "Acc - Rings": [
+    {
+      "mat_guid": "c72b3cdf1e0a9234b9465aa876580868",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Silver.mat",
+      "tex_guid": null,
+      "tex_path": null
+    },
+    {
+      "mat_guid": "c72b3cdf1e0a9234b9465aa876580868",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Silver.mat",
+      "tex_guid": null,
+      "tex_path": null
+    }
+  ],
+  "Shoes - Socks": [
+    {
+      "mat_guid": "fe2f08177de26a346bf89b0f6ce72665",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Shoes\\Socks\\Socks 1.mat",
+      "tex_guid": "188ad2bf69e987e47bfe5799c968c32f",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\White.png"
+    }
+  ],
+  "Acc - Harness": [
+    {
+      "mat_guid": "e7e4b1c178e889e4889661a293158f4c",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Harness\\Harness.mat",
+      "tex_guid": "7ddf8fabecd753e4a904ae0196ed3c2a",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Black.png"
+    },
+    {
+      "mat_guid": "c72b3cdf1e0a9234b9465aa876580868",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Silver.mat",
+      "tex_guid": null,
+      "tex_path": null
+    }
+  ],
+  "Acc - Hip Chain": [
+    {
+      "mat_guid": "c72b3cdf1e0a9234b9465aa876580868",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Silver.mat",
+      "tex_guid": null,
+      "tex_path": null
+    }
+  ],
+  "Acc - Earrings": [
+    {
+      "mat_guid": "c72b3cdf1e0a9234b9465aa876580868",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Silver.mat",
+      "tex_guid": null,
+      "tex_path": null
+    }
+  ],
+  "Acc - Braclets": [
+    {
+      "mat_guid": "c72b3cdf1e0a9234b9465aa876580868",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Silver.mat",
+      "tex_guid": null,
+      "tex_path": null
+    },
+    {
+      "mat_guid": "6226fc022f0356e49b2e795d531ce973",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Braclet\\Bracelet.mat",
+      "tex_guid": "3cea3bf347b8f2c4fa1749236a10f392",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Braclet\\bracelet band_BaseColor black.png"
+    }
+  ],
+  "Acc - Arm Harness": [
+    {
+      "mat_guid": "6426299d9c8caa542bad8dd16caaadef",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Harness\\arm.mat",
+      "tex_guid": "7ddf8fabecd753e4a904ae0196ed3c2a",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Black.png"
+    },
+    {
+      "mat_guid": "c72b3cdf1e0a9234b9465aa876580868",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Silver.mat",
+      "tex_guid": null,
+      "tex_path": null
+    }
+  ],
+  "Eyes": [
+    {
+      "mat_guid": "db16650590df7144488fd812c51dc58a",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Body\\Eyes.mat",
+      "tex_guid": "6753b68e1be795f47bfd69292d00ac43",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Body\\NS2.png"
+    },
+    {
+      "mat_guid": "db16650590df7144488fd812c51dc58a",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Body\\Eyes.mat",
+      "tex_guid": "6753b68e1be795f47bfd69292d00ac43",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Body\\NS2.png"
+    }
+  ],
+  "Species - Dragon WIngs": [
+    {
+      "mat_guid": "7849c2d2c7fa6a2428d53697532aba1e",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Wings.mat",
+      "tex_guid": null,
+      "tex_path": null
+    }
+  ],
+  "Acc - Top Horns": [
+    {
+      "mat_guid": "b247fe4a3d7492b48afd2efcddac5ee8",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Horns.mat",
+      "tex_guid": null,
+      "tex_path": null
+    }
+  ],
+  "Shoes - Converse": [
+    {
+      "mat_guid": "0058c99642eebb745bffb2c849dc2350",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Shoes\\Converse\\Conv.mat",
+      "tex_guid": "4a335f64a6654cd4e982082b9dc7b7f2",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Shoes\\Converse\\Conv.png"
+    }
+  ],
+  "Tops - Fishnet": [
+    {
+      "mat_guid": "a74df79dc2df02e4e9132cb5003a8fd1",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Tops\\Fishnet\\Shirt 1.mat",
+      "tex_guid": "499363ffdc784ac459595b7e68bdb59e",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Tops\\Fishnet\\LS Normal Alpha2.png"
+    }
+  ],
+  "Bottoms - Baggy Jeans": [
+    {
+      "mat_guid": "410fb2a142d494e4a96e3ada6a4b4122",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Bottoms\\Baggy Jeans\\Baggy Jeans 3.mat",
+      "tex_guid": "06ff2891e8abb05489b019260aa8b3fc",
+      "tex_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Bottoms\\Baggy Jeans\\chainwear jeans_BaseColor black stars.png"
+    },
+    {
+      "mat_guid": "c72b3cdf1e0a9234b9465aa876580868",
+      "mat_path": "D:\\VRChatProjects\\Ignis4\\Assets\\Ignis by Kirisa\\Mats\\Acc\\Silver.mat",
+      "tex_guid": null,
+      "tex_path": null
+    }
+  ]
+}
